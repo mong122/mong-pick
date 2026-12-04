@@ -1,14 +1,7 @@
 {
- "updated": "2026-12-04 04:37",
+ "updated": "2026-12-04 19:19",
  "category": "https://blog.naver.com/PostList.naver?blogId=eleode123&from=postList&categoryNo=29",
  "jobs": [
-  {
-   "url": "https://blog.naver.com/eleode123/224486114823",
-   "title": "근로복지공단 대구병원 채용 2026 하반기 청년인턴 7명, 월 176만 1천 원 · 11월 27일 17시 30분 마감",
-   "thumb": "https://blogthumb.pstatic.net/MjAyNjExMjFfNTIg/MDAxNzk1MjQ3ODEyMDIw.xO6xR35wMSUttvr3BHYrxXZots4QLu3tZ1Hubstzks4g.8J8X6hj-0qd7puJmL8Xqcf0MYucXrYZh026REv3tIAMg.JPEG/00.jpg?type=s3",
-   "end": "2026-11-27T17:30",
-   "posted": "2026-11-21"
-  },
   {
    "url": "https://blog.naver.com/eleode123/224475643572",
    "title": "한국교육개발원 연구직(부연구위원) 채용 공고: 접수 일정·자격·전형 총정리 (11월 27일 마감)",
@@ -521,11 +514,25 @@
    "posted": "2026-12-02"
   },
   {
+   "url": "https://blog.naver.com/eleode123/224503814856",
+   "title": "한국보훈복지의료공단 채용 2026 하반기 업무지원직 20명, 월 222만 5천 원 · 12월 17일 9시 마감",
+   "thumb": "https://blogthumb.pstatic.net/MjAyNjEyMDRfMTgy/MDAxNzk2MzU0MjgyOTU4.KnsliUuixmyb8S0UJNDBr6L_AOqkeihDPIv8seFzewcg.pakKovsyWO-bcqaAH7_-abK14f2GKCyHJ4hSCQIW7MMg.JPEG/00.jpg?type=s3",
+   "end": "2026-12-17T09:00",
+   "posted": "2026-12-04"
+  },
+  {
    "url": "https://blog.naver.com/eleode123/224496007176",
    "title": "자동차손해배상진흥원 채용 2026 하반기 정규직 경력 2명, 선임 연 6,700만 원 수준 · 12월 17일 10시 마감",
    "thumb": "https://blogthumb.pstatic.net/MjAyNjExMjhfMTk3/MDAxNzk1ODUxMzA0MzM1.0EKJ11BRo70hAdl8WTz0kRBDUNN7BOGY_CVc3_e3wb0g.LA3Y3NSeTyKfuxPu_byg2dYh-k7LObEvmBwwXOsJoGgg.JPEG/00.jpg?type=s3",
    "end": "2026-12-17T10:00",
    "posted": "2026-11-28"
+  },
+  {
+   "url": "https://blog.naver.com/eleode123/224503803835",
+   "title": "한국조세재정연구원 채용 2026 하반기 행정직(전문원) 1명, 초봉 약 3,133만 원 · 12월 17일 10시 마감",
+   "thumb": "https://blogthumb.pstatic.net/MjAyNjEyMDRfMjQ0/MDAxNzk2MzUxOTYyNjI5.wyxyKRDPhbHH_AmZzfcZddauB4zONlVSilm27dcDFcsg.JZ8lJFNV4Q41jP0GAfG-XD8W4BdQBUSScPJoKDbpvAQg.JPEG/00.jpg?type=s3",
+   "end": "2026-12-17T10:00",
+   "posted": "2026-12-04"
   },
   {
    "url": "https://blog.naver.com/eleode123/224502447729",
@@ -540,6 +547,27 @@
    "thumb": "https://blogthumb.pstatic.net/MjAyNjEyMDNfMzYg/MDAxNzk2MjY2ODQ2Nzk5.4oot_-CAVB5d8nA0q_f7mYRFvW-Y_3Qo29xIPDVJRnQg.6V3qpHty37Db9wMYdk6y7xNmDBeszRtq1dtZa6Kc5GMg.JPEG/00.jpg?type=s3",
    "end": "2026-12-17T12:00",
    "posted": "2026-12-03"
+  },
+  {
+   "url": "https://blog.naver.com/eleode123/224503818778",
+   "title": "한국특허기술진흥원 채용 2026 하반기 특허심사지원 21명, 연 약 3,620만 원 · 12월 17일 18시 마감",
+   "thumb": "https://blogthumb.pstatic.net/MjAyNjEyMDRfMjMg/MDAxNzk2MzU0NDk4NTI5.wdcIbeg5A01JUa9cqv4FhGGLqYSvK_q4kMKaiuRGNM0g.WCp55jGHnQC1bLhLRy46JGlBo2oECoj16bTSMCH-zSEg.JPEG/00.jpg?type=s3",
+   "end": "2026-12-17T18:00",
+   "posted": "2026-12-04"
+  },
+  {
+   "url": "https://blog.naver.com/eleode123/224503810394",
+   "title": "국립암센터 채용 2026 정규직 사무직 5명, 연봉 약 3,475만 원 · 12월 18일 17시 마감",
+   "thumb": "https://blogthumb.pstatic.net/MjAyNjEyMDRfMTcy/MDAxNzk2MzUzOTY4NzU5.vtI73Gc7zvA_jOcIyZgpx7S3xK5oKlZasBpyU2rCvGsg.RdTz6_qK8LJBUki1FErCgq9Y1udRrICdPqXzJ6y5THog.JPEG/00.jpg?type=s3",
+   "end": "2026-12-18T17:00",
+   "posted": "2026-12-04"
+  },
+  {
+   "url": "https://blog.naver.com/eleode123/224503825034",
+   "title": "인천항보안공사 채용 2026 하반기 출입증발급 전담원 1명 · 12월 18일 18시 마감",
+   "thumb": "https://blogthumb.pstatic.net/MjAyNjEyMDRfMTEw/MDAxNzk2MzU0Njc4OTIw.BiYirQ9LGHlj_Yt1sshXZj4bRQypYIxpaISZzgXrNV4g.PZCPmygXEQy2Bv2dPCKEDtB7L49ticMGk40lwsp5qMEg.JPEG/00.jpg?type=s3",
+   "end": "2026-12-18T18:00",
+   "posted": "2026-12-04"
   },
   {
    "url": "https://blog.naver.com/eleode123/224496009422",
